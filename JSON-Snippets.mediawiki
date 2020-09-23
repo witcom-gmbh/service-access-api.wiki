@@ -1,0 +1,51 @@
+<pre>
+{
+  "name": "HA-LWL",
+  "description": "WiTCOM Hausanschluss",
+  "allowedObjectType": "InfraPassive",
+  "numberOfEndpoints": 1,
+  "offerScope": {
+    "code": "U"
+  },
+  "scope": {
+    
+    "code": "U"
+  }
+}
+</pre>
+
+<pre>
+{
+  "name": "ETH-WHOLEBUY",
+  "description": "Eingekauftes Ethernet",
+  "allowedObjectType": "InfraOtherOperator",
+  "numberOfEndpoints": 2,
+  "offerScope": {
+    
+    "code": "S"
+  },
+  "scope": {
+    
+    "code": "S"
+  }
+}
+</pre>
+<pre>
+{
+  "name": "GROUP-WHOLEBUY",
+  "description": "Gruppierung von Services anderer Carrier",
+  "allowedObjectType": {
+    "name": "OtherOperatorGroup",
+    "code": "OtherOperatorGroup"
+  },
+  "numberOfEndpoints": 2,
+  "offerScope": {
+    
+    "code": "S"
+  },
+  "scope": {
+    
+    "code": "S"
+  }
+}	
+</pre>
