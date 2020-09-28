@@ -2,7 +2,9 @@
 {
   "name": "HA-LWL",
   "description": "WiTCOM Hausanschluss",
-  "allowedObjectType": "InfraPassive",
+  "allowedObjectType": {
+    "code": "InfraPassive"
+  },
   "numberOfEndpoints": 1,
   "offerScope": {
     "code": "U"
@@ -18,7 +20,9 @@
 {
   "name": "ETH-WHOLEBUY",
   "description": "Eingekauftes Ethernet",
-  "allowedObjectType": "InfraOtherOperator",
+  "allowedObjectType": {
+    "code": "InfraOtherOperator"
+  },
   "numberOfEndpoints": 2,
   "offerScope": {
     
