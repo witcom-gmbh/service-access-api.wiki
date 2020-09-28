@@ -16,7 +16,9 @@
 }
 </pre>
 
+<pre>
 curl -X POST "http://service-access-api.dev.witcom.services/api/v1/serviceaccess" -H  "accept: application/json" -H  "Content-Type: application/json" -d "{\"name\":\"hausanschluss nummer 1\",\"projectId\":\"12345\",\"resources\":[{\"type\":{\"code\":\"RMDB_ZONE\"},\"referenceId\":\"BNHEU5RZP00QH0\",\"description\":\"keine\"}],\"subType\":{\"subtypeId\":1},\"type\":\"CreateUpdateServiceAccessInfraPassiveDTO\"}"
+</pre>
 
 ==Subtypes==
 
