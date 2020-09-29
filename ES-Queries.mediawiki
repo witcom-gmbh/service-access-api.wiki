@@ -11,7 +11,7 @@ curl -X GET "es:9200/location/_search?pretty" -H 'Content-Type: application/json
   }
 }
 '
-
+<pre>
 curl -X GET "localhost:9200/location/_search?pretty" -H 'Content-Type: application/json' -d'
 {
   "query": {
@@ -27,9 +27,9 @@ curl -X GET "localhost:9200/location/_search?pretty" -H 'Content-Type: applicati
   }
 }
 '
+</pre>
 
-
-
+<pre>
 curl -X GET "localhost:9200/location/_search?pretty" -H 'Content-Type: application/json' -d'
 {
   "query": {
@@ -42,7 +42,9 @@ curl -X GET "localhost:9200/location/_search?pretty" -H 'Content-Type: applicati
   }
 }
 '
+</pre>
 
+<pre>
 curl -X GET "localhost:9200/location/_search?pretty" -H 'Content-Type: application/json' -d'
 {
   "query": {
@@ -55,7 +57,9 @@ curl -X GET "localhost:9200/location/_search?pretty" -H 'Content-Type: applicati
   }
 }
 '
+</pre>
 
+<pre>
 curl -X GET "localhost:9200/location/_search?pretty" -H 'Content-Type: application/json' -d'
 {
   "query": {
@@ -71,8 +75,9 @@ curl -X GET "localhost:9200/location/_search?pretty" -H 'Content-Type: applicati
   }
 }
 '
+</pre>
 
-
+<pre>
 curl -X GET "localhost:9200/location/_search?pretty" -H 'Content-Type: application/json' -d'
 {
   "query": {
@@ -82,7 +87,9 @@ curl -X GET "localhost:9200/location/_search?pretty" -H 'Content-Type: applicati
   }
 }
 '
+</pre>
 
+<pre>
 curl -X GET "localhost:9200/location/_search?pretty" -H 'Content-Type: application/json' -d'
 {
   "query": {
@@ -94,9 +101,9 @@ curl -X GET "localhost:9200/location/_search?pretty" -H 'Content-Type: applicati
   }
 }
 '
+</pre>
 
-
-
+<pre>
 curl -X GET "es:9200/location/_search?pretty" -H 'Content-Type: application/json' -d'
 {
   "query": {
@@ -112,3 +119,4 @@ curl -X GET "es:9200/location/_search?pretty" -H 'Content-Type: application/json
   }
 }
 '
+</pre>
