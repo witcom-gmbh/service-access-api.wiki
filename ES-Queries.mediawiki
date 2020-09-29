@@ -1,3 +1,4 @@
+<pre>
 curl -X GET "es:9200/location/_search?pretty" -H 'Content-Type: application/json' -d'
 {
   "query": {
@@ -11,12 +12,14 @@ curl -X GET "es:9200/location/_search?pretty" -H 'Content-Type: application/json
   }
 }
 '
+</pre>
 <pre>
 curl -X GET "localhost:9200/location/_search?pretty" -H 'Content-Type: application/json' -d'
+GET /location/_search
 {
   "query": {
     "multi_match": {
-      "query": "wilhelmstrasse 18 wiesbaden",
+      "query": "veit",
       "type": "bool_prefix",
       "fields": [
         "addresses.fullAddress",
